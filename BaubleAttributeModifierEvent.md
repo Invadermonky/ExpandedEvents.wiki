@@ -2,8 +2,10 @@
 Event - [`BaubleAttributeModifierEvent`](https://github.com/Invadermonky/ExpandedEvents/blob/master/src/main/java/com/expandedevents/api/event/BaubleAttributeModifierEvent.java)
 
 <p>
-Similar to the <a href="https://github.com/Invadermonky/ExpandedEvents/wiki/ItemAttributeModifierEvent"> <code>ItemAttributeModifierEvent</code></a>, this allows event allows developers to easily add, remove, or modify bauble attribute values. For a direct item implementation of this feature, see <code>IAttributeBauble</code> below.
+Similar to the <a href="https://github.com/Invadermonky/ExpandedEvents/wiki/ItemAttributeModifierEvent"> <code>ItemAttributeModifierEvent</code></a>, this event allows developers to easily add, remove, or modify bauble attribute values. For a direct item implementation of this feature, see <code>IAttributeBauble</code> below.
 </p>
+
+---
 
 ## IAttributeBauble
 
@@ -16,6 +18,7 @@ A direct implementation of bauble attributes built into the <code>IBauble</code>
 ---
 
 ## Examples
+### Bauble Event Handling
 ```java
 @SubscribeEvent
 public static void onBaubleAttribute(BaubleAttributeModifierEvent event) {
@@ -43,6 +46,7 @@ public static void onBaubleAttribute(BaubleAttributeModifierEvent event) {
     }
 ```
 
+### Attribute Bauble Items
 ```java
 public class ItemTestAttributeRing extends Item implements IAttributeBauble {
     public static final UUID RING_ARMOR_BONUS = UUID.fromString("dc2e35db-02f1-4eb9-99e7-25f19903d0cc");
