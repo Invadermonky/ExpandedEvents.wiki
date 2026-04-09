@@ -1,2 +1,0 @@
-## IAttribute Bauble
-Interface - [`IAttributeBauble`]()
